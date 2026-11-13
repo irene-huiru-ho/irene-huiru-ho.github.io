@@ -4,6 +4,10 @@ layout: homepage
 
 ## About Me
 
+<div class="announcement">
+  📢 <strong>I am on the 2026&ndash;2027 job market</strong>, looking for tenure-track faculty or industry scientist positions!
+</div>
+
 I am currently a PhD student from the [People and Robots Laboratory](https://peopleandrobots.wisc.edu/?repeat=w3tc) in the Department of Computer Science at the University of Wisconsin-Madison. I am currently advised by [Dr. Bilge Mutlu](http://bilgemutlu.com). 
 
 My research centers on **Human-Robot Interaction (HRI) and Embodied AI**. I study how to design embodied AI agents that interact with people in responsible and socially appropriate ways, which includes adapting to how people interact, empowering people’s capabilities, and meeting their expectations for safety. I am interested in using large language models, multimodal inputs and outputs, and environmental context to develop interaction paradigms for human-centered robotic systems. In particular, I focus on household settings, using methods such as field deployment, prototype development, and experimental design.

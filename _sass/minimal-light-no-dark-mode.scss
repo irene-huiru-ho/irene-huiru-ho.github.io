@@ -192,6 +192,22 @@ papertitle {
         box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.22);
       }
 
+// Highlighted callout for a short, time-sensitive notice (e.g. job market).
+.announcement {
+  background: #e4f1f2;
+  border-left: 4px solid #018790;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 0 0 20px;
+  color: #024c52;
+  line-height: 1.5;
+}
+
+.announcement a {
+  color: #005461;
+  text-decoration: underline;
+}
+
 h3, h4, h5, h6 {
   font-weight: 600;
   color:#043361;
