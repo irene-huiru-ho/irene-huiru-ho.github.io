@@ -1,5 +1,13 @@
 main:
 
+  - title: "Exploring Student Perspectives on Interacting with Social Robots for Homework"
+    doi: https://dl.acm.org/doi/abs/10.1145/3773077.3806106
+    authors: <strong>Hui-Ru Ho</strong>, Bengisu Cagiltay, Justina Wang, Rabia Ibtasar, Bilge Mutlu, Joseph E. Michaelis
+    conference_short: IDC '26
+    conference: "Proceedings of the Interaction Design and Children Conference <strong>(IDC 2026)</strong>."
+    pdf: https://dl.acm.org/doi/pdf/10.1145/3773077.3806106
+    image: ./assets/img/idc26_teasor.png
+
   - title: "SET-PAiREd: Designing for Parental Involvement in Learning with an AI-Assisted Educational Robot"
     doi: https://dl.acm.org/doi/full/10.1145/3706598.3713330
     authors: <strong>Hui-Ru Ho</strong>, Nitigya Kargeti, Ziqi Liu, Bilge Mutlu
