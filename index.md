@@ -19,7 +19,7 @@ Before I join this PhD program, I earned my dual Master's degree in both Compute
 
 ## News
 
-- **[Dec. 2026]** Passed my PhD preliminary exam! I am grateful for the support from my committee members: [Bilge Mutlu](https://bmutlu.github.io) (advisor), [Fred Sala](https://pages.cs.wisc.edu/~fredsala/), [Mike Hagenow](https://www.hageneaux.com/), [Heather Kirkorian](https://humanecology.wisc.edu/staff/kirkorian-heather/), and [Hae Won Park](https://web.media.mit.edu/~haewon/)
+- **[Dec. 2026]** Passed my PhD preliminary exam! I am grateful for the support from my committee members: [Bilge Mutlu](https://bmutlu.github.io) (advisor), [Fred Sala](https://pages.cs.wisc.edu/~fredsala/), [Mike Hagenow](https://www.hageneaux.com/), [Heather Kirkorian](https://humanecology.wisc.edu/staff/kirkorian-heather/), and [Hae Won Park](https://www.media.mit.edu/people/haewon/overview/)
 - **[Oct. 2026]** I finished my internship as an Applied Scientist at [Amazon](https://www.amazon.science) ([Fauna Robotics](https://faunarobotics.com))!
 - **[Sept. 2026]** I am serving as the Lead Program Chair for [HRI 2027 Pioneers Workshop](https://hripioneers.org).
 - **[Jun. 2026]** I started my internship as an Applied Scientist at Amazon (Fauna Robotics).
